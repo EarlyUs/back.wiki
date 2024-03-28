@@ -37,7 +37,7 @@ public int hashCode() {
 <br>
 
 ## 🛠 서비스 구조 및 흐름
-<img src="https://blog.kakaocdn.net/dn/nn1NH/btsFt3BRvzR/xMSfFzHPA4gkRdwd2wEMaK/img.png" width="500">
+<img src="https://blog.kakaocdn.net/dn/nn1NH/btsFt3BRvzR/xMSfFzHPA4gkRdwd2wEMaK/img.png" width="600">
 <br>
 
 ### 배포 흐름
